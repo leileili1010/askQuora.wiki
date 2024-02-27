@@ -4,10 +4,15 @@
 - Users should be able to update questions they created.
 - Users should be able to delete questions they created.
 
-## Answers/Comments
+## Answers
+- Users should be able to view all answers on a question.
+- Users should be able to create new answers on a question.
+- Users should be able to update their answers.
+- Users should be able to delete their answers.
+
+## Comments
 - Users should be able to view all comments on a question.
 - Users should be able to create new comments on a question.
-- Users should be able to update their comments.
 - Users should be able to delete their comments.
 
 ## Follow/Save for Later
