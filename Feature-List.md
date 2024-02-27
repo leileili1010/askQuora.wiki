@@ -15,15 +15,15 @@
 - Users should be able to create new comments on a question.
 - Users should be able to delete their comments.
 
-## Follow/Save for Later
+## Topics
+- Users should be able to create a new topic.
+- Users should be able to follow a topic or add a topic to their question(s).
+- Users should be able to unfollow or change/remove topics from their questions.
+
+## Bonus: Follow/Save for Later
 - Users should be able to view all of their saved questions.
 - Users should be able to save a question for later.
 - Users should be able to remove a question from their saved questions.
-
-## Topics
-- Users should be able to view all topics on a question.
-- Users should be able to add a topic to their question(s).
-- Users should be able to change or remove topics from their questions.
 
 ## Bonus: Search
 Users should be able to search for questions by topic/tag/title.

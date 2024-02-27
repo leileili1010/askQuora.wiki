@@ -61,7 +61,11 @@
     - So that I can share my thoughts and insights with other users.
 
 ## View Answers
+- As a logged in or logged out user, I want to be able to view all comments on a question
+- As a logged in user, I want to be able to view all my answers on user/<int:user_id>/answer 
 
 ## Update Answers
+wherever my answer appears, I want to be able to update my anwser when click on the edit button.
 
 ## Delete Answers
+wherever my answer appears, I want to be able to update my anwser when click on the delete button.
