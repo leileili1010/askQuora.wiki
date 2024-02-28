@@ -1,3 +1,5 @@
-![image](https://github.com/leileili1010/askQuora/assets/143532361/e61b34d7-3175-4943-813a-37cc867ab86c)
+
+![askQuora (1)](https://github.com/leileili1010/askQuora/assets/143532361/a963ddce-2a31-4ace-aeb0-829637a92280)
+
 
 
