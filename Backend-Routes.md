@@ -16,3 +16,9 @@
   - Method: GET
   - URL: /api/questions/posted-questions
   - Body: None
+
+## Post a new question
+- Request
+  - Method: POST
+  - URL: /api/questions/new
+  - Body: None
